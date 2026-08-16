@@ -1,3 +1,5 @@
+
+
 # Analysis tools for split-seq
 
 ## Requirements
@@ -79,7 +81,7 @@ Running `split-seq all` with `--output_dir <output_dir>` generates three output 
 
 The first folder contains the read mappings and read assignments. Some important files:
 
-- `read_assignments.csv` - this is a table that contains the gene assignment for every cell barcode-UMI combination.
+- `read_assignment.csv` - this is a table that contains the gene assignment for every cell barcode-UMI combination.
 - `single_cells_barcoded_head.fastq.gz` - this contains all reads in read1 that have a valid cell barcode. Each read is labeled with its barcode-UMI combination.
 - `single_cells_barcoded_headAligned.sorted.bam` - this file contains the alignment to the genome for all reads in `single_cells_barcoded_head.fastq.gz`.
 
